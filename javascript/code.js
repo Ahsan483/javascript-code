@@ -1,4 +1,4 @@
-let name = "Ahsan";
-let age = 25;
+let name = "ASLAM";
+let age = 18;
 console.log(name);
 console.log(age);
